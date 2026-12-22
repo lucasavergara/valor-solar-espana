@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Datos: se reconstruyen descargándolos, no van al repo
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Jupyter: copias de seguridad automáticas
+.ipynb_checkpoints/
+
+# Secretos: claves de API, nunca al repo
+.env
